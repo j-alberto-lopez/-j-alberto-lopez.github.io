@@ -199,6 +199,37 @@ img {
   margin-top: 0;
 }
 
+.skills-card-learning {
+  background: linear-gradient(135deg, var(--color-surface), #edf5f3);
+  border-color: rgba(15, 61, 62, 0.35);
+  grid-column: span 2;
+}
+
+.card-heading {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  justify-content: space-between;
+}
+
+.card-heading h3 {
+  margin-bottom: var(--space-1);
+}
+
+.status-label {
+  background: var(--color-accent);
+  border-radius: 999px;
+  color: var(--color-accent-contrast);
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.25rem 0.7rem;
+  text-transform: uppercase;
+}
+
 .project-flow {
   margin: 0.75rem 0;
   color: var(--color-accent);
@@ -232,6 +263,13 @@ img {
 .certification-card-featured {
   border-color: rgba(15, 61, 62, 0.35);
   box-shadow: var(--shadow);
+}
+
+.certification-card-current {
+  background: linear-gradient(135deg, var(--color-surface), #edf5f3);
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow);
+  grid-column: 1 / -1;
 }
 
 .certification-issuer {
@@ -406,6 +444,10 @@ img {
 
   .certifications-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skills-card-learning {
+    grid-column: auto;
   }
 
   .certification-actions .btn {
